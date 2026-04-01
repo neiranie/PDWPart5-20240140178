@@ -1,0 +1,343 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    background-color: #0d1117;
+    background-image:
+        radial-gradient(ellipse at 20% 50%, rgba(114, 201, 180, 0.06) 0%, transparent 60%),
+        radial-gradient(ellipse at 80% 20%, rgba(180, 120, 60, 0.05) 0%, transparent 50%);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: 'Raleway', sans-serif;
+    color: #e8e0d0;
+}
+
+a { text-decoration: none; }
+
+/* ====================================================
+   SITE HEADER
+   ==================================================== */
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 3rem;
+    background: rgba(5, 8, 14, 0.95);
+    border-bottom: 1px solid rgba(114, 201, 180, 0.2);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.logo-icon {
+    color: #72c9b4;
+    font-size: 1.2rem;
+}
+
+.logo-text {
+    font-family: 'Cinzel', serif;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    color: #d4c89a;
+}
+
+.top-nav {
+    display: flex;
+    gap: 2rem;
+}
+
+.top-nav a {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    color: rgba(232, 224, 208, 0.55);
+    transition: color 0.3s;
+}
+
+.top-nav a:hover,
+.top-nav a.active {
+    color: #72c9b4;
+}
+
+.top-nav a.active {
+    border-bottom: 2px solid #72c9b4;
+    padding-bottom: 2px;
+}
+
+/* ====================================================
+   PAGE HERO
+   ==================================================== */
+.page-hero {
+    position: relative;
+    text-align: center;
+    padding: 4rem 2rem 3rem;
+    overflow: hidden;
+}
+
+.hero-bg-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: 'Cinzel', serif;
+    font-size: 10rem;
+    font-weight: 900;
+    color: rgba(114, 201, 180, 0.04);
+    letter-spacing: 0.3em;
+    pointer-events: none;
+    white-space: nowrap;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.element-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(114, 201, 180, 0.12);
+    border: 1px solid rgba(114, 201, 180, 0.35);
+    color: #72c9b4;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    padding: 0.35rem 1.2rem;
+    border-radius: 50px;
+    margin-bottom: 1rem;
+}
+
+.element-icon { font-size: 1rem; }
+
+/* ID #judul – Judul utama halaman */
+#judul {
+    font-family: 'Cinzel', serif;
+    font-size: 3.5rem;
+    font-weight: 900;
+    color: #ffffff;
+    letter-spacing: 0.12em;
+    text-shadow:
+        0 0 40px rgba(114, 201, 180, 0.3),
+        0 2px 4px rgba(0,0,0,0.8);
+    margin: 0.5rem 0;
+    text-align: center;
+}
+
+#judul-sub {
+    font-size: 0.9rem;
+    color: rgba(232, 224, 208, 0.5);
+    letter-spacing: 0.08em;
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.divider-line {
+    width: 120px;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #72c9b4, transparent);
+    margin: 0 auto;
+}
+
+/* ====================================================
+   TABLE
+   ==================================================== */
+table {
+    display: inline-block;
+    border-collapse: separate;
+    border-spacing: 0;
+    border: 1px solid rgba(114, 201, 180, 0.15);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow:
+        0 0 60px rgba(0,0,0,0.6),
+        0 0 0 1px rgba(114, 201, 180, 0.08);
+    margin: 1.5rem auto 2rem;
+}
+
+/* Header row */
+.thead-row {
+    background: linear-gradient(90deg, #0a1628 0%, #0f1f2e 50%, #0a1628 100%);
+}
+
+#jdl {
+    font-family: 'Cinzel', serif;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    color: #72c9b4;
+    text-align: center;
+    padding: 1rem 2rem;
+    border-bottom: 1px solid rgba(114, 201, 180, 0.25);
+    text-transform: uppercase;
+}
+
+/* Data rows */
+.data-row {
+    transition: background 0.3s ease;
+}
+
+.data-row:nth-child(even) {
+    background: rgba(255,255,255,0.02);
+}
+
+.data-row:hover {
+    background: rgba(114, 201, 180, 0.05);
+}
+
+/* Image cell */
+.img-cell {
+    padding: 1.5rem 1rem;
+    text-align: center;
+    vertical-align: middle;
+    border-right: 1px solid rgba(114, 201, 180, 0.08);
+    border-bottom: 1px solid rgba(114, 201, 180, 0.08);
+}
+
+/* Character image wrapper */
+.char-img-wrap {
+    position: relative;
+    display: inline-block;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.char-img-wrap img {
+    display: block;
+    border-radius: 10px;
+    transition: transform 0.4s ease;
+    filter: drop-shadow(0 4px 20px rgba(114, 201, 180, 0.25));
+}
+
+.char-img-wrap:hover img {
+    transform: scale(1.06);
+}
+
+/* Gradient overlays per character */
+.kazuha   { box-shadow: 0 0 30px rgba(114, 201, 180, 0.2); }
+.venti    { box-shadow: 0 0 30px rgba(80, 180, 220, 0.2); }
+.wanderer { box-shadow: 0 0 30px rgba(140, 100, 220, 0.2); }
+.xiao     { box-shadow: 0 0 30px rgba(60, 180, 120, 0.2); }
+.heizou   { box-shadow: 0 0 30px rgba(200, 160, 80, 0.2); }
+.traveler { box-shadow: 0 0 30px rgba(220, 200, 100, 0.2); }
+
+/* Info cell */
+.info-cell {
+    padding: 1.5rem 2rem;
+    vertical-align: middle;
+    border-right: 1px solid rgba(114, 201, 180, 0.08);
+    border-bottom: 1px solid rgba(114, 201, 180, 0.08);
+    min-width: 260px;
+}
+
+/* Element tag badge */
+.char-element-tag {
+    display: inline-block;
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    padding: 0.2rem 0.8rem;
+    border-radius: 50px;
+    margin-bottom: 0.8rem;
+}
+
+.anemo-tag {
+    background: rgba(114, 201, 180, 0.15);
+    color: #72c9b4;
+    border: 1px solid rgba(114, 201, 180, 0.3);
+}
+
+/* Label kiri (Nama, Elemen, dll) */
+#member {
+    width: 100px;
+    display: inline-block;
+    font-size: 0.78rem;
+    color: rgba(232, 224, 208, 0.45);
+    font-weight: 300;
+    letter-spacing: 0.05em;
+}
+
+/* ID tiap nilai profil */
+#mnama {
+    font-family: 'Raleway', sans-serif;
+    font-weight: 700;
+    font-size: 0.9rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #ffffff;
+    display: inline-block;
+    cursor: pointer;
+}
+
+#mposisi {
+    font-family: 'Raleway', sans-serif;
+    font-weight: 600;
+    font-size: 0.85rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #72c9b4;
+    display: inline-block;
+    cursor: pointer;
+}
+
+#mtgl {
+    font-family: 'Raleway', sans-serif;
+    font-weight: 400;
+    font-size: 0.85rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #b0c8e0;
+    display: inline-block;
+    cursor: pointer;
+}
+
+#msub {
+    font-family: 'Raleway', sans-serif;
+    font-weight: 400;
+    font-size: 0.85rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #c8b87a;
+    display: inline-block;
+    cursor: pointer;
+}
+
+#mrarity {
+    font-size: 0.9rem;
+    color: #f0c040;
+    display: inline-block;
+    letter-spacing: 2px;
+}
+
+/* Row dividers */
+.left-div  { width: 100px; display: inline-block; }
+.right-div { display: inline-block; }
+
+/* ====================================================
+   FOOTER
+   ==================================================== */
+.site-footer {
+    text-align: center;
+    padding: 2rem;
+    border-top: 1px solid rgba(114, 201, 180, 0.12);
+    margin-top: 2rem;
+}
+
+.site-footer p {
+    font-size: 0.78rem;
+    color: rgba(232, 224, 208, 0.3);
+    letter-spacing: 0.06em;
+    margin-bottom: 0.3rem;
+}
+
+.footer-note {
+    color: rgba(114, 201, 180, 0.4) !important;
+    font-size: 0.72rem !important;
+    font-style: italic;
+}
